@@ -1,0 +1,6 @@
+# local ignores - michel-ops5
+node_modules/
+dist/
+.DS_Store
+.vscode/
+coverage/
