@@ -1,0 +1,9 @@
+/* web-starter (michel-ops5): Work in progress — mostly for my own workflow. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
